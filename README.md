@@ -29,7 +29,7 @@ Portfolio: [brontis.vercel.app](https://brontis.vercel.app)
  
 ## Selected projects
  
-- **Project Aegis (OSBRONT):** a health-tech platform for accessible healthcare and medicine delivery. It is built around authentication, role-based access, pharmacy workflows, medicine orders, payments and delivery. Website, backend and mobile app are in separate repositories.
+- **[Project Aegis (OSBRONT)](https://osbront.com.ng):** a health-tech platform for accessible healthcare and medicine delivery. It is built around authentication, role-based access, pharmacy workflows, medicine orders, payments and delivery. Website, backend and mobile app are in separate repositories.
 - **[Bworld Interiors](https://github.com/bront888/bworld-interiors):** an online store for home furnishings, with Paystack payments and WhatsApp ordering.
 - **[catalogue-api](https://github.com/Bront888/catalogue-api):** a FastAPI products service with Pydantic validation and an automated test suite, being migrated to PostgreSQL.
 - **[brontis](https://github.com/Bront888/brontis):** my portfolio site, built with React, TypeScript and Vite.
