@@ -1,92 +1,44 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Bront888/Bront888/main/assets/brontis-hero-v2.svg" alt="BRONTIS — Graphic Artist and Creative Developer" width="100%" />
-
-</div>
-
+# Brontis
+ 
+Software developer and designer, based in Nigeria. I build web and mobile products, with a focus on Python backends, clean interfaces and payments. I am also a Learn2Earn fellow in AI-Native Full-Stack Engineering.
+ 
+Portfolio: [brontis.vercel.app](https://brontis.vercel.app)
+ 
 ---
-
-## 🎨 Graphic Artist • Creative Developer • Builder
-
-I'm **Brontis** — a graphic artist and software builder working across **visual identity, graphic design, UI/UX, motion, AI and product engineering**.
-
-My creative workflow starts with **Canva** — where I turn ideas into visual identities, campaigns, presentations and digital content — and extends into code when an idea needs to become a real product.
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Bront888/Bront888/main/assets/brontis-creative-system.svg" alt="The Brontis creative system" width="100%" />
-
-</div>
-
-### What I Create
-
-- **Brand Identity** — logos, visual direction, brand systems and guidelines
-- **Graphic Design** — social campaigns, promotional graphics, presentations and digital artwork
-- **UI/UX Design** — interfaces, layouts, prototypes and mobile experiences
-- **Motion & Visual Content** — animated graphics, video concepts and visual storytelling
-- **Creative Development** — turning visual concepts into functional web and mobile products
-- **AI-Enhanced Creative Workflows** — exploring intelligent tools for faster design and product development
-
----
-
-## 🧰 My Creative × Engineering Toolkit
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Bront888/Bront888/main/assets/brontis-tools.svg" alt="Brontis creative and engineering toolkit" width="100%" />
-
-</div>
-
-| Domain | Tools / Technologies |
+ 
+## What I do
+ 
+- **Product engineering:** REST APIs, payment flows, web and mobile applications.
+- **UI/UX and visual design:** interfaces, layouts, prototypes and brand identity, designed in Canva and implemented in code.
+- **Testing and documentation:** automated tests, clear READMEs and small, well-described commits.
+ 
+## Technical skills
+ 
+| Area | Technologies |
 |:---|:---|
-| **Design** | Canva |
-| **Frontend / Mobile** | Flutter · UI/UX · Responsive Interfaces |
-| **Backend** | Python · FastAPI · SQLAlchemy · REST APIs |
-| **AI** | LLM APIs · RAG · AI Engineering |
-| **DevOps** | Git · GitHub · Docker · Linux |
-
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Backend | FastAPI, Pydantic, REST API design, pytest, Paystack integration |
+| Frontend and mobile | React, Next.js, Flutter, responsive interfaces |
+| Data and cloud | PostgreSQL (Supabase), Vercel, Cloudflare |
+| Tools | Git, GitHub, Linux |
+| Design | Canva |
+ 
+**Currently learning:** SQLAlchemy, LLM APIs, retrieval-augmented generation (RAG), AI agents and model evaluation, and Docker.
+ 
 ---
-
-## ⚡ Currently Building — OSBRONT
-
-<div align="center">
-
-### Healthcare. Connected.
-
-**Every Life Within Reach.**
-
-</div>
-
-**Project Aegis** is the engineering platform behind OSBRONT — a health-tech system designed around accessible, safe healthcare and medicine delivery.
-
-The platform is being developed around **authentication, role-based access, pharmacy/pharmacist workflows, medicine orders, order state management, payments, verification, delivery, and AI-assisted workflows.**
-
+ 
+## Selected projects
+ 
+- **Project Aegis (OSBRONT):** a health-tech platform for accessible healthcare and medicine delivery. It is built around authentication, role-based access, pharmacy workflows, medicine orders, payments and delivery. Website, backend and mobile app are in separate repositories.
+- **[Bworld Interiors](https://github.com/bront888/bworld-interiors):** an online store for home furnishings, with Paystack payments and WhatsApp ordering.
+- **[catalogue-api](https://github.com/Bront888/catalogue-api):** a FastAPI products service with Pydantic validation and an automated test suite, being migrated to PostgreSQL.
+- **[brontis](https://github.com/Bront888/brontis):** my portfolio site, built with React, TypeScript and Vite.
+- **[ai-week1](https://github.com/Bront888/ai-week1):** Python practice with classes, custom exceptions and pytest.
+ 
 ---
-
-## 🧠 How I Work
-
-> **Build. Learn. Create. Impact.**
-
-I don't want to only make things that work. I want them to **look intentional, feel coherent, solve a real problem, and hold up technically.**
-
----
-
-## 🌌 Areas I'm Exploring
-
-`Graphic Design` · `Brand Identity` · `UI/UX` · `Motion Design` · `AI` · `Health-Tech` · `Startups` · `Product Engineering`
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Bront888/Bront888/main/assets/brontis-logo.svg" alt="BRONTIS logo" width="110" />
-
-### BUILD • LEARN • CREATE • IMPACT
-
-<sub>Graphic Artist • Creative Developer • AI Builder • Health-Tech Founder</sub>
-
-<br /><br />
-
-<sub>© 2026 Brontis</sub>
-
-</div>
+ 
+## Contact
+ 
+- Portfolio: [brontis.vercel.app](https://brontis.vercel.app)
+- GitHub: [Bront888](https://github.com/Bront888)
+ 
